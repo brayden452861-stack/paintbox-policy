@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111522">
+  <meta name="description" content="Paintbox privacy policy: what the VR app processes, how multiplayer works, and how to request deletion.">
+  <link rel="icon" type="image/png" href="meta-icon-1024-solid.png">
+  <title>Privacy Policy — Paintbox</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #f4f6ff;
+      --muted: #b4bfd6;
+      --panel: #192238;
+      --line: #34435f;
+      --blue: #5b7cff;
+      --orange: #ff7a1a;
+      --bg: #0d1220;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      scroll-behavior: smooth;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: radial-gradient(ellipse at 85% 0%, #1c2b50 0, var(--bg) 43rem); line-height: 1.65; }
+    a { color: #a9bdff; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: white; }
+    .wrap { width: min(1080px, calc(100% - 36px)); margin: 0 auto; }
+    header { padding: 22px 0; border-bottom: 1px solid #ffffff18; }
+    .top { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 12px; color: var(--ink); font-weight: 800; letter-spacing: .02em; text-decoration: none; }
+    .brand img { width: 46px; height: 46px; border-radius: 13px; object-fit: cover; }
+    nav { display: flex; gap: 22px; flex-wrap: wrap; font-size: .93rem; }
+    nav a { color: var(--muted); text-decoration: none; }
+    .hero { padding: 62px 0 44px; max-width: 780px; }
+    .eyebrow { color: #b9c7ff; text-transform: uppercase; letter-spacing: .14em; font-size: .76rem; font-weight: 800; }
+    h1 { font-size: clamp(2.4rem, 7vw, 4.4rem); line-height: 1.04; letter-spacing: -.045em; margin: 14px 0; }
+    .lede { max-width: 700px; color: var(--muted); font-size: 1.13rem; }
+    .draft { margin: 28px 0 0; padding: 16px 18px; border: 1px solid #ffb45f77; border-left: 4px solid var(--orange); border-radius: 12px; background: #5a351e44; }
+    .draft strong { color: #ffd2a5; }
+    .draft ul { margin: 8px 0 0; padding-left: 21px; color: #f1d9c2; }
+    .layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); align-items: start; gap: 34px; padding: 10px 0 76px; }
+    aside { position: sticky; top: 20px; padding: 18px; border: 1px solid var(--line); border-radius: 16px; background: #141c2dcc; }
+    aside strong { display: block; margin-bottom: 10px; }
+    aside a { display: block; padding: 6px 0; color: var(--muted); font-size: .91rem; text-decoration: none; }
+    article { min-width: 0; }
+    section { padding: 24px 0; border-bottom: 1px solid #ffffff18; scroll-margin-top: 22px; }
+    section:first-child { padding-top: 0; }
+    h2 { margin: 0 0 12px; font-size: 1.45rem; letter-spacing: -.02em; }
+    h3 { margin: 22px 0 7px; font-size: 1.04rem; }
+    p { margin: 9px 0; }
+    ul { padding-left: 22px; }
+    li { margin: 7px 0; }
+    .note { color: var(--muted); }
+    .callout { padding: 14px 16px; margin: 14px 0; background: #1b2944; border: 1px solid #3b527b; border-radius: 12px; }
+    .required { color: #ffd29c; font-weight: 700; }
+    footer { border-top: 1px solid #ffffff18; padding: 24px 0 42px; color: var(--muted); font-size: .9rem; }
+    @media (max-width: 760px) {
+      .top { align-items: flex-start; flex-direction: column; }
+      nav { gap: 14px; }
+      .hero { padding-top: 45px; }
+      .layout { grid-template-columns: 1fr; gap: 18px; }
+      aside { position: static; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; }
+      aside strong { grid-column: 1 / -1; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="#top"><img src="meta-icon-1024-solid.png" alt="Paintbox icon"><span>PAINTBOX</span></a>
+      <nav aria-label="Page navigation">
+        <a href="#data">Data</a><a href="#sharing">Sharing</a><a href="#choices">Your choices</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="top" class="wrap">
+    <div class="hero">
+      <div class="eyebrow">Privacy, in plain language</div>
+      <h1>Your worlds.<br>Clear choices.</h1>
+      <p class="lede">This policy explains what Paintbox processes when you build, play online, use voice chat, or publish a world.</p>
+      <div class="draft" role="note">
+        <strong>Working draft — review it against the live app and services before making this page public.</strong>
+        <ul>
+          <li>Developer: MoNo Studios · Publisher: MoNoKitty</li>
+          <li>Privacy/support email: <span>brayden452861@gmail.com</span></li>
+          <li>Intended age group: Children ages 10–12. The publisher says parental approval is handled through an external process.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="layout">
+      <aside aria-label="Contents">
+        <strong>On this page</strong>
+        <a href="#who">Who this covers</a><a href="#data">Data processed</a><a href="#uses">How it is used</a>
+        <a href="#sharing">Who receives it</a><a href="#retention">Storage and retention</a><a href="#choices">Your choices</a>
+        <a href="#children">Children</a><a href="#changes">Policy changes</a><a href="#contact">Contact</a>
+      </aside>
+
+      <article>
+        <section id="who">
+          <h2>Who this policy covers</h2>
+          <p>This policy covers the Paintbox VR application and its online features, including multiplayer rooms, voice chat, published worlds, moderation, model search, and update checks. It applies to the PC and Meta Quest builds. Paintbox is developed by MoNo Studios and published by MoNoKitty.</p>
+          <p><strong>Developer:</strong> MoNo Studios</p>
+          <p><strong>Publisher:</strong> MoNoKitty</p>
+          <p><strong>Store content rating:</strong> ESRB Everyone</p>
+          <p><strong>Last updated:</strong> December 7, 2026</p>
+        </section>
+
+        <section id="data">
+          <h2>Data Paintbox processes</h2>
+          <p>Paintbox can work locally. Online features send some information over the network so rooms, shared worlds, and moderation can work.</p>
+          <h3>Saved on your device</h3>
+          <ul>
+            <li>Your chosen player name, a random persistent player ID, settings, and local world saves.</li>
+            <li>Avatar/model files and other content you download or choose to use.</li>
+            <li>If you choose Sketchfab downloads, your Sketchfab API token is saved in the app's local data and sent to Sketchfab when you request a model download.</li>
+          </ul>
+          <h3>When you play multiplayer</h3>
+          <ul>
+            <li>Your display name and persistent player ID.</li>
+            <li>Live head and hand position/orientation, hand movement, avatar information, and gameplay changes such as object movement, paint, and shared world state. This lets other players see and interact with you in the room.</li>
+            <li>Room details such as the room code, room/world name, host name and ID, player list and IDs, player count, game mode, and whether the room is public.</li>
+            <li>Network connection information, including local and public IP addresses, may be used to discover or connect players. Direct peer connections can make an IP address visible to other participants or their network path.</li>
+          </ul>
+          <h3>Microphone and voice chat</h3>
+          <p>The current game defaults its microphone setting to on and requests microphone permission on Android. While you are hosting or joining an online room with the mic enabled, Paintbox detects speech activity and sends short audio chunks to the other players. The inspected game code does not save voice as recordings. Voice chat is not sent while you are offline. You can turn the mic off in the game's Online settings or revoke microphone permission in your device settings.</p>
+          <h3>Published worlds and reports</h3>
+          <ul>
+            <li>If you publish a world, Paintbox sends its title, description, author/display name, preview image, world data, and model files used in it. Public worlds can be viewed and downloaded by other players.</li>
+            <li>If you send a moderation report, the report may include the category, target/player/world/server name or ID, your display name and player ID, the room code, reason, and details you enter. The moderation service also receives your IP address for abuse prevention and stores it with the report.</li>
+            <li>For moderation and ban checks, the app sends room and player-list details to the moderation service while you host a room. It also checks whether a player ID or room has been banned or closed.</li>
+          </ul>
+          <h3>Optional online services</h3>
+          <ul>
+            <li>Sketchfab receives model search terms when you search its library. If you download a model, Sketchfab processes the request and your API token.</li>
+            <li>Paintbox checks GitHub for update information and may download updates from the Paintbox update repository.</li>
+            <li>Paintbox contacts a public IP lookup service and Google's STUN service to help establish online connections.</li>
+          </ul>
+          <p class="note">This list reflects the current project code reviewed for this draft. A future build may add or change data flows; the policy should be updated with the app.</p>
+        </section>
+
+        <section id="uses">
+          <h2>How data is used</h2>
+          <p>Paintbox uses the information above to save your local settings and worlds, connect players, show your avatar and actions, transmit voice chat, host and share worlds, process safety reports, apply moderation decisions, search/download models you request, and check for game updates.</p>
+          <p>The publisher confirms that Paintbox has no ads. The project code reviewed did not show an in-game analytics SDK.</p>
+        </section>
+
+        <section id="sharing">
+          <h2>Who receives data</h2>
+          <ul>
+            <li><strong>Other players:</strong> People in your room receive the name, avatar, live pose, voice (when enabled), and shared gameplay/world information needed for the session.</li>
+            <li><strong>World and moderation services:</strong> Paintbox uses Cloudflare Worker endpoints to host published worlds and support reports, room moderation, and bans. The moderation worker stores report and ban information in a database.</li>
+            <li><strong>Lobby brokers:</strong> Online room discovery and relay use public MQTT brokers operated by EMQX, HiveMQ, or Mosquitto. Native builds use plain MQTT/TCP for this lobby connection; browser builds use secure WebSockets.</li>
+            <li><strong>Optional providers:</strong> Sketchfab handles model searches/downloads, GitHub hosts update files, and Google provides the STUN service used to help connect players.</li>
+            <li><strong>Meta:</strong> Meta processes information under its own platform policies when you use a Meta Quest device or Meta services.</li>
+          </ul>
+          <div class="callout">Paintbox's current multiplayer code does not provide end-to-end encryption. Room and gameplay traffic may travel directly between players or through a lobby relay. Avoid sharing sensitive information in voice chat or a room.</div>
+          <p>Published worlds are visible to other users. Other players may keep copies or screenshots after a world is unpublished, and third-party providers process network requests under their own policies.</p>
+        </section>
+
+        <section id="retention">
+          <h2>Storage and retention</h2>
+          <ul>
+            <li>Local settings, IDs, saves, and downloaded files remain on your device until you delete them or clear/uninstall Paintbox.</li>
+            <li>Published worlds are intended to stay available until the owner removes them or the service operator removes them. The game project does not include the world-service implementation, so its deletion timing and backup retention period have not been verified.</li>
+            <li>The moderation worker stores reports and ban records in its database without automatic expiry. Closing a report changes its status but does not delete it; expired bans may also remain stored.</li>
+            <li>Room listings are updated while a host is online. Stale listing cleanup is handled by the moderation service.</li>
+          </ul>
+          <p>Network providers may also keep connection logs under their own retention policies.</p>
+        </section>
+
+        <section id="choices">
+          <h2>Your choices and deletion requests</h2>
+          <ul>
+            <li>Play offline to avoid multiplayer voice, pose sharing, and room discovery.</li>
+            <li>Turn off your microphone in Online settings or revoke the app's microphone permission in the device settings.</li>
+            <li>Unpublish a world from the app's world controls. This does not remove copies other players already downloaded.</li>
+            <li>Delete local app data or uninstall Paintbox to remove locally saved settings, profile ID, and saves.</li>
+          </ul>
+          <p>To ask for deletion or access to information held by Paintbox, contact <a href="mailto:brayden452861@gmail.com">brayden452861@gmail.com</a>. Include your player name and, if available, your player ID and the world/report involved. Do not send a password or payment details. The game does not currently provide an in-app account deletion request.</p>
+        </section>
+
+        <section id="children">
+          <h2>Children's privacy</h2>
+          <p>Paintbox is intended primarily for children ages 10–12. The game code reviewed does not implement age verification or parental consent inside Paintbox; the publisher says parental approval is handled through an external process. Online play can process display names, persistent player IDs, voice, head/hand pose, and game state as described above. Parents or guardians can contact <a href="mailto:brayden452861@gmail.com">brayden452861@gmail.com</a> with privacy or deletion requests.</p>
+        </section>
+
+        <section id="changes">
+          <h2>Changes to this policy</h2>
+          <p>When Paintbox's data practices change, the publisher should update this page and the policy link in the app listing. The date at the top will show when this policy was last revised.</p>
+        </section>
+
+        <section id="contact">
+          <h2>Contact</h2>
+          <p><strong>Developer:</strong> MoNo Studios</p>
+          <p><strong>Publisher:</strong> MoNoKitty</p>
+          <p><strong>Privacy contact:</strong> <a href="mailto:brayden452861@gmail.com">brayden452861@gmail.com</a></p>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer><div class="wrap">Paintbox · Privacy Policy · Working draft — review against the live app and services before publishing.</div></footer>
+</body>
+</html>
