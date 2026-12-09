@@ -1,7 +1,5 @@
 # Paintbox Privacy Policy
 
-**Working draft — review it against the live app and services before making it public.**
-
 - Developer: **MoNo Studios**
 - Publisher: **MoNoKitty**
 - Privacy/support email: **brayden452861@gmail.com**
@@ -45,7 +43,7 @@ The current game defaults its microphone setting to on and requests microphone p
 - Paintbox checks GitHub for update information and may download updates from the Paintbox update repository.
 - Paintbox contacts a public IP lookup service and Google's STUN service to help establish online connections.
 
-This list reflects the current project code reviewed for this draft. Future builds may add or change data flows; this policy should be updated with the app.
+This list reflects the current version of Paintbox. If a future version changes what data it uses, this policy will be updated.
 
 ## How data is used
 
